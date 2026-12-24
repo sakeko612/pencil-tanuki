@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 510" role="img" aria-label="戴着画家围巾的浣熊吉祥物">
+  <defs>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#202239" opacity=".22"/></pattern>
+    <clipPath id="tail"><path d="M388 354C451 351 471 292 464 252c-6-36 16-67 43-61 43 9 56 82 35 136-23 60-78 91-146 84Z"/></clipPath>
+  </defs>
+  <g stroke="#202239" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Ringed tail -->
+    <path d="M388 354C451 351 471 292 464 252c-6-36 16-67 43-61 43 9 56 82 35 136-23 60-78 91-146 84Z" fill="#a6a4a3"/>
+    <g clip-path="url(#tail)" stroke="none" fill="#363747">
+      <path d="M450 218q48 19 102 17l8 34q-57 11-111-21Z"/>
+      <path d="M460 281q45 28 98 21l-10 35q-52 10-98-24Z"/>
+      <path d="M435 339q43 37 94 40l-24 29q-49-9-88-45Z"/>
+      <path d="M404 381q35 28 70 41l-48 12-38-34Z"/>
+      <path d="M510 187q23 11 37 45l-83-19Z"/>
+    </g>
+    <path d="M484 218q9-15 24-16M527 300q-6 36-26 52" fill="none" stroke="#e5d9c8" stroke-width="4"/>
+    <!-- Jacket and scarf -->
+    <path d="M221 286q-43 24-63 86l-22 96q109 29 288 0l-20-96q-12-55-57-83Z" fill="#b77a36"/>
+    <path d="M166 397l-20 71q91 22 137 17l-8-115Z" fill="#92602f"/>
+    <path d="M351 311q39 21 54 74l19 83-56 10-22-105Z" fill="#754a28"/>
+    <path d="M228 311l-30 36 42 19-19 31 60 66 4-114Z" fill="#d39a4b"/>
+    <path d="M341 310l33 35-37 24 15 23-65 72-2-117Z" fill="#d39a4b"/>
+    <path d="M260 327l25 30 38-31 12 67-49 67-44-72Z" fill="#fff1d6"/>
+    <path d="M226 286q47 27 116-3l13 30q-58 43-128 8l-15-18Z" fill="#b65b32"/>
+    <path d="M268 322l-21 48-31-9-26 13 28-60Z" fill="#b65b32"/>
+    <path d="M239 324l-26 30M288 331q23-1 46-15" fill="none" stroke="#7e3927" stroke-width="3"/>
+    <path d="M370 390l25 4 5 22-27-3Z" fill="#f4c34b"/>
+    <path d="M379 398l11 2m-10 5 10 2" stroke-width="2.5"/>
+    <!-- Raised sleeve -->
+    <path d="M174 341q-18 6-38 1l-26-40-35 19q9 53 52 78 36 13 72-12l25-37Z" fill="#b77a36"/>
+    <path d="M78 315l34-20 16 24-39 23Z" fill="#e0ac59"/>
+    <path d="M136 355q11 15 23 19m-57-22 17 21" fill="none" stroke-width="3"/>
+    <!-- Paintbrush -->
+    <g transform="rotate(-30 94 271)">
+      <path d="M89 330l1-117h13l-5 117q-4 9-9 0Z" fill="#ed6948"/>
+      <path d="M89 215l-2-21h20l-4 22Z" fill="#b8c7ce"/>
+      <path d="M87 195q-4-20 18-40-3 15 4 23 4 10-3 17Z" fill="#f5c747"/>
+      <path d="M88 181q8-2 17-14m-12 40h10" fill="none" stroke-width="2.5"/>
+    </g>
+    <!-- Gripping paw -->
+    <path d="M83 321q-13-3-19-15l-9-19q-3-8 5-11 5-1 9 5l-4-13q-2-9 6-10 6 0 10 11l-1-11q0-8 7-8 7 1 10 18l4 8q10-11 17-5 8 6-2 18l-12 20Z" fill="#a5a5a5"/>
+    <path d="M69 281l8 15m4-27 6 20m15-11-8 14" fill="none" stroke-width="3"/>
+    <!-- Ears -->
+    <path d="M181 153q-24-33-17-83 39 0 76 36l-2 47Z" fill="#87898c"/>
+    <path d="M174 84q26 8 47 33l-29 20q-16-24-18-53Z" fill="#d39c94"/>
+    <path d="M345 112q26-38 68-49 8 45-12 83l-45 12Z" fill="#87898c"/>
+    <path d="M365 118q18-26 39-40 0 31-15 55Z" fill="#d39c94"/>
+    <!-- Head silhouette -->
+    <path d="M176 148q17-38 62-49l-8-14 27 8 17-17 10 17q63-5 105 37l15 27 22 12-15 11 21 19-24 5 12 19-23 3q-23 63-106 78-80-1-119-63l-25-9 12-13-24-13 19-14-15-13Z" fill="#a9aaab"/>
+    <path d="M174 160l-15 13 15 7-24 18 24 9-10 15 32 9q-14-32-3-66Z" fill="#777d85"/>
+    <path d="M387 151l29 19-16 12 25 16-24 4 13 18-24 6q11-42-3-75Z" fill="#777d85"/>
+    <!-- Mask -->
+    <path d="M183 166q22-36 64-31 27 4 44 27 23-28 52-31 39-5 62 28-12 41-45 56-31 6-68-26-33 32-70 30-31-11-39-53Z" fill="#343546"/>
+    <path d="M191 160q20-22 49-19m112-3q27 1 42 19" fill="none" stroke="#666879" stroke-width="4"/>
+    <!-- Eyes -->
+    <path d="M206 174q18-25 44-13 12 6 22 21-36 20-62 2Z" fill="#fff5dc"/>
+    <path d="M309 180q12-21 32-26 22-5 41 17-24 28-53 19Z" fill="#fff5dc"/>
+    <ellipse cx="246" cy="176" rx="10" ry="16" fill="#d79a35"/>
+    <ellipse cx="345" cy="172" rx="10" ry="16" fill="#d79a35"/>
+    <ellipse cx="248" cy="176" rx="4" ry="11" fill="#202239"/>
+    <ellipse cx="347" cy="172" rx="4" ry="11" fill="#202239"/>
+    <circle cx="251" cy="169" r="3.5" fill="white" stroke="none"/><circle cx="350" cy="165" r="3.5" fill="white" stroke="none"/>
+    <path d="M210 151q22-15 42-5m76-1q24-15 45-3" fill="none" stroke-width="5"/>
+    <!-- Muzzle -->
+    <path d="M282 188q-22 2-39 17-25 2-34 22 3 32 42 48 38 20 80 2 36-15 44-45-13-22-43-28-26-18-50-16Z" fill="#eee1cb"/>
+    <path d="M270 203q18-10 40-2 9 5 3 14l-18 13q-7 4-13-1l-15-13q-5-6 3-11Z" fill="#25283a"/>
+    <path d="M278 205q12-5 24-2" stroke="#858696" stroke-width="3" fill="none"/>
+    <path d="M293 228l-1 13q-16 16-36 2m36-2q19 16 36-3" fill="none" stroke-width="3.5"/>
+    <path d="M274 252q17 8 36-2-11 18-25 12Z" fill="#e77969" stroke-width="3"/>
+    <g fill="#555567" stroke="none"><circle cx="230" cy="223" r="2.4"/><circle cx="240" cy="232" r="2.4"/><circle cx="252" cy="220" r="2.4"/><circle cx="340" cy="222" r="2.4"/><circle cx="352" cy="229" r="2.4"/><circle cx="359" cy="218" r="2.4"/></g>
+    <path d="M225 230l-32-6m36 15-34 1m153-12 32-8m-29 18 34 0" fill="none" stroke-width="2.5"/>
+    <path d="M246 111q14-7 26-7m39 0q20 0 36 8" fill="none" stroke="#e3d7c7" stroke-width="4"/>
+    <path d="M202 251l9 15m155-15-9 15" fill="none" stroke="#6d707c" stroke-width="3"/>
+    <path d="M175 468q93 22 230-1" fill="none" stroke-width="4"/>
+  </g>
+  <path d="M160 398l49 20-16 51-47-3Zm215 30 37-20 9 56-39 8Z" fill="url(#dots)"/>
+  <g stroke="#202239" stroke-width="4" stroke-linejoin="round" fill="#fff1d6">
+    <path d="M105 105l5 13 15 4-15 5-5 15-5-15-14-5 14-4Z"/>
+    <path d="M467 107l4 10 12 4-12 4-4 13-4-13-11-4 11-4Z"/>
+  </g>
+  <g stroke="#202239" stroke-width="3" stroke-linecap="round"><path d="M137 146l-13-7m21-6-7-12m305 38 12-11m-6 25 17-4"/></g>
+</svg>
